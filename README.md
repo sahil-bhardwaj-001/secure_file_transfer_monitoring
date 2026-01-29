@@ -14,7 +14,7 @@ This tool is designed to automatically handle its own setup (dependencies, virtu
 ### 1. Clone the repository
 ```bash
 git clone <repo_url>
-cd Secure_File_Transfer_Monitoring_System
+cd secure_file_transfer_monitoring
 ```
 
 ### 2. Run the Tool (OS Specific)
