@@ -1,0 +1,35 @@
+monitoring:
+  sensitive_paths:
+    - /tmp/sensitive_data
+    - ./sensitive_docs
+  allowed_destinations:
+    - /tmp/safe_backup
+    - ./approved_transfers
+  risky_roots:
+    linux:
+      - /mnt
+      - /media
+      - /tmp
+    windows:
+      - D:
+      - E:
+    macos:
+      - /Volumes
+
+correlation:
+  window_seconds: 15.0
+  max_buffer_size: 10000
+
+integrity:
+  enabled: true
+  hash_algorithm: sha256
+  max_file_size_mb: 100
+
+logging:
+  log_file: "sfm_events.jsonl"
+  report_dir: "reports"
+  level: INFO
+
+alerts:
+  console_output: true
+  min_severity: medium
